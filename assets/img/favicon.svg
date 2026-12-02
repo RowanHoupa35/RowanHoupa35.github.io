@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Stencil R Left Stem -->
+  <path fill="#0f172a" d="M8 14h5.8v36H8V14Z"/>
+  <!-- Detached R Bowl -->
+  <path fill="#0f172a" d="M17.2 14h7.3c5.8 0 9.8 3.7 9.8 9.2 0 5.5-4 9.2-9.8 9.2h-7.3v-5.4h6.8c2.7 0 4.5-1.5 4.5-3.8 0-2.3-1.8-3.8-4.5-3.8h-6.8V14Z"/>
+  <!-- Detached Diagonal R Leg -->
+  <path fill="#0f172a" d="M22.2 35.4h6.4L35.4 50H29l-6.8-14.6Z"/>
+  <!-- Stencil H Left Stem -->
+  <path fill="#0f172a" d="M38.5 14h5.8v36h-5.8V14Z"/>
+  <!-- Floating H Crossbar -->
+  <path fill="#0f172a" d="M46.6 29.2h3.4l-1.4 5.6h-3.4l1.4-5.6Z"/>
+  <!-- Stencil H Right Stem (split) -->
+  <path fill="#0f172a" d="M51.2 14H57v13.5l-5.8 3V14Z"/>
+  <path fill="#0f172a" d="M51.2 33.8l5.8-3V50h-5.8V33.8Z"/>
+</svg>
